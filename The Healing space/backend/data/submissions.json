@@ -1,0 +1,34 @@
+{
+  "inquiries": [
+    {
+      "id": "d59c5937-627d-46db-aba1-b3c5da88ef34",
+      "createdAt": "2026-12-03T19:16:19.889Z",
+      "name": "Vikrant Ruhela",
+      "email": "vikrantrohilla607@gmail.com",
+      "phone": "08168904514",
+      "format": "in-person",
+      "availability": [
+        "morning"
+      ],
+      "note": ""
+    },
+    {
+      "id": "55498562-f60c-485a-b094-7359cb34246a",
+      "createdAt": "2026-12-03T19:25:53.404Z",
+      "name": "deep",
+      "email": "deepak@gmail.com",
+      "phone": "",
+      "format": "video",
+      "availability": [
+        "afternoon"
+      ],
+      "note": ""
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "vikrantrohilla607@gmail.com",
+      "createdAt": "2026-12-03T19:16:42.617Z"
+    }
+  ]
+}
